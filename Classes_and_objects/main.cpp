@@ -52,9 +52,9 @@ int main() {
 
   firstSpeaker.recordCommand();
 
-  cout << "\nAssistant names:\n";
-  cout << firstSpeaker.getAssistantName() << '\n';
-  cout << secondSpeaker.getAssistantName() << '\n';
+  cout << "\nAssistant names:\n"
+       << firstSpeaker.getAssistantName() << '\n'
+       << secondSpeaker.getAssistantName() << '\n';
 
   cout << "\nDevice cards:\n";
   printCard(firstSpeaker);
